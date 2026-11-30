@@ -71,7 +71,7 @@ export default function App() {
 
     const controller = new AbortController();
     const timer = window.setTimeout(() => {
-      fetch('/api/user/data', {
+      fetch('https://aarogya-mitra-server.onrender.com/api/user/data', {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',
