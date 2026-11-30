@@ -3,7 +3,7 @@ const CACHE_NAME = 'aarogya-mitra-v1';
 const APP_FILES = [
   '/',
   '/index.html',
-  '/manifest.json',
+  '/manifest.webmanifest',
   '/icon-192.png',
   '/icon-512.png'
 ];
