@@ -1,0 +1,11 @@
+{
+  "name": "Aarogya Mitra",
+  "short_name": "Aarogya",
+  "description": "Family Health Care App",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#059669",
+  "orientation": "portrait"
+}
