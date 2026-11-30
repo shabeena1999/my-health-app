@@ -307,6 +307,18 @@ function buildInitialUserData(user: StoredUser, language: string): Record<string
 async function startServer() {
   const app = express();
   app.use(express.json({ limit: '512kb' }));
+  app.use((req, res, next) => {
+  res.header('Access-Control-Allow-Origin', 'https://shabeena1999.github.io');
+  res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
+  res.header('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+  res.header('Access-Control-Allow-Credentials', 'true');
+
+  if (req.method === 'OPTIONS') {
+    return res.sendStatus(204);
+  }
+
+  next();
+});
 
   app.use((_req, res, next) => {
     res.setHeader('X-Content-Type-Options', 'nosniff');
