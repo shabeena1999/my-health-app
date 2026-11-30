@@ -120,7 +120,7 @@ export default function App() {
 
   const handleLogout = () => {
     if (authToken) {
-      fetch('/api/auth/logout', {
+      fetch('https://aarogya-mitra-server.onrender.com/api/auth/logout', {
         method: 'POST',
         headers: {
           Authorization: `Bearer ${authToken}`,
